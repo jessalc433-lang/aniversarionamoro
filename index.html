@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jéssica & Vinicius ❤️</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Jéssica & Vinicius ❤️</h1>
+        <p>Uma aventura chamada nós</p>
+        <div class="phase-indicator" id="phaseIndicator">Fase 1 de 3 — Colete os corações</div>
+    </header>
+
+    <main class="game-container">
+        <!-- FASE 1: JOGO ORIGINAL DE PLATAFORMA -->
+        <section id="phase1" class="phase active">
+            <canvas id="game" width="800" height="450">
+                Seu navegador não suporta Canvas.
+            </canvas>
+            <p class="instructions">Encontre os 5 corações pelo caminho!</p>
+            <div class="controls">
+                <button id="left" aria-label="Mover para esquerda">⬅</button>
+                <button id="jump" aria-label="Pular">⬆ PULAR</button>
+                <button id="right" aria-label="Mover para direita">➡</button>
+            </div>
+            <p id="message" aria-live="polite">
+                Use as setas ou A e D para andar. Espaço para pular!
+            </p>
+            <button id="toMemory" class="next-button hidden">Continuar para a fase 2 💗</button>
+        </section>
+
+        <!-- FASE 2: JOGO DA MEMÓRIA -->
+        <section id="phase2" class="phase hidden">
+            <h2>Fase 2 — Nossas lembranças 📸</h2>
+            <p class="phase-description">Encontre os pares das nossas fotos. Cada lembrança combina com outra! ❤️</p>
+            <div class="memory-stats">
+                <span>Tentativas: <strong id="attempts">0</strong></span>
+                <span>Pares encontrados: <strong id="pairs">0</strong>/6</span>
+            </div>
+            <div id="memoryBoard" class="memory-board" aria-label="Jogo da memória"></div>
+            <p id="memoryMessage" aria-live="polite">Encontre os 6 pares para abrir a última surpresa!</p>
+            <button id="toLetter" class="next-button hidden">Ir para a última fase 💌</button>
+        </section>
+
+        <!-- FASE 3: CARTA -->
+        <section id="phase3" class="phase hidden">
+            <h2>Fase 3 — Uma cartinha para você 💌</h2>
+            <p class="phase-description">Depois de todas essas lembranças, ainda tenho algo para te dizer...</p>
+            <div class="letter-scene">
+                <div class="envelope" id="envelope">
+                    <div class="envelope-flap"></div>
+                    <div class="envelope-heart">♥</div>
+                </div>
+                <button id="openLetter" class="next-button">Abrir minha carta ❤️</button>
+            </div>
+            <article id="letter" class="letter hidden" aria-live="polite">
+                <div id="letterText" class="letter-text"></div>
+                <div id="letterSignature" class="letter-signature"></div>
+            </article>
+            <p id="finalMessage" class="final-message hidden">Feliz nosso primeiro mês. Que seja apenas o começo de uma vida inteira juntos. ❤️</p>
+        </section>
+    </main>
+
+    <script src="js/game.js"></script>
+</body>
+</html>

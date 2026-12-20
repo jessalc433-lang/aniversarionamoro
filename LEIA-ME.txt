@@ -1,0 +1,29 @@
+JÉSSICA & VINICIUS ❤️ — COMO INSTALAR
+
+1. Extraia o ZIP mantendo as pastas.
+2. Coloque os sprites que você já usa em:
+   assets/jessica.png
+   assets/vinicius.png
+3. Coloque seis fotos do casal na pasta assets/fotos/ com estes nomes:
+   foto1.jpg
+   foto2.jpg
+   foto3.jpg
+   foto4.jpg
+   foto5.jpg
+   foto6.jpg
+4. Abra index.html no navegador (ou use a extensão Live Server do VS Code).
+
+A estrutura esperada:
+index.html
+css/style.css
+js/game.js
+assets/jessica.png
+assets/vinicius.png
+assets/fotos/foto1.jpg ... foto6.jpg
+
+COMO FUNCIONAM AS FASES
+- Fase 1: seu jogo original de plataforma e coleta dos cinco corações.
+- Fase 2: jogo da memória com seis fotos duplicadas (12 cartas).
+- Fase 3: envelope e carta com efeito de digitação.
+
+As fotos não estão incluídas no ZIP: adicione suas próprias imagens nos seis caminhos indicados.
